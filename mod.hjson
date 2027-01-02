@@ -1,23 +1,16 @@
-#the mod name as displayed in-game
-displayName: "Java Mod Template"
-
-#the internal name of your mod
-name: "example-java-mod"
-
-#your name
-author: "You"
-
-#the fully qualified main class of the mod
-main: "example.ExampleJavaMod"
-
-#the mod description as seen in the mod dialog
-description: "A Mindustry Java mod template."
-
-#the mod version
-version: 1.0.0
-
-#the minimum game build required to run this mod
-minGameVersion: 160.3
-
-#this is a java mod
+name: "carpe-diem-extended"
+main: "carpediemextended.CarpeDiem"
+version: "(Alpha) Build 1"
+minGameVersion: 159
 java: true
+dependencies: ["carpe-diem"]
+displayName: "[#ffc39b]Carpe[] [#b2daff]Diem:[] [#e8e80e]Extended[]"
+author: "Mohammed The Awesome"
+subtitle: "[#ffc39b]SEIZE[] THE [#b2daff]DAY[]"
+description:
+'''
+An addon for Carpe Diem, a peaceful campaign mod made by nullotte.
+Build production lines, decode archives, and launch landing pods (Cores) across the sectors of Asphodel, a cold planet ravaged by the forces of war. Salvage what remains of the Coalition, and restore their industry to its former glory.
+
+This Addon is barely complete in terms of code, items, blocks etc. Either way, I hope you'll enjoy what this Addon has to offer.
+'''
